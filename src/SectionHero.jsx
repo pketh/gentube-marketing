@@ -48,7 +48,9 @@ function SectionHero({ dataset }) {
         ))}
       </div>
 
-      <div className="embla-label">{slides[selectedIndex]?.label}</div>
+      <div className="embla-label-wrap">
+        <div className="embla-label">{slides[selectedIndex]?.label}</div>
+      </div>
 
       <div className="embla" ref={emblaRef}>
         <div className="embla-container">

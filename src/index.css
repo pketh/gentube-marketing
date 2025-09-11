@@ -1,6 +1,7 @@
 :root {
   --color-primary: white;
   --color-primary-background: black;
+  --color-badge-background: #6a61ff;
 }
 
 body {
