@@ -69,7 +69,7 @@ function SectionHero({ dataset }) {
           />
         ))}
       </div>
-      <div class="row center">
+      <div className="row center">
         <div className="embla-label-triangle" style={triangleStyle()}></div>
       </div>
       <div className="badge">
@@ -93,8 +93,8 @@ function SectionHero({ dataset }) {
           ))}
         </div>
       </div>
-      <div class="row center">
-        <ButtonCTA dataset={dataset} />
+      <div className="row center">
+        <ButtonCTA dataset={dataset} isLarge={true} />
       </div>
     </section>
   );

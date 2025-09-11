@@ -2,7 +2,17 @@ import { useCallback, useEffect, useState, useRef } from "react";
 
 import ButtonCTA from "./ButtonCTA";
 
-// const remixesDataset = [{}];
+const remixDatasets = [
+  {
+    sourceImage: "/placeholder.webp",
+    sourceAvatar: "/avatar.webp",
+    resultVideo: "/resultVideo.webp",
+    resultImage: null,
+    resultAvatar: "/avatar.webp",
+    name: "▶️ Make Video",
+    isFavorited: true,
+  },
+];
 
 function SectionRemix({ dataset }) {
   return (
@@ -20,7 +30,7 @@ function SectionRemix({ dataset }) {
           <img className="heart" src="/heart.svg" />
           <div className="line-arrow"></div>
           <div className="badge">
-            <span>▶️ Make Video</span>
+            <span>{remixDatasets[0].name}</span>
           </div>
         </div>
         <div className="remix-media remix-video">
