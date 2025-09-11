@@ -1,6 +1,6 @@
 import ButtonCTA from "./ButtonCTA";
 
-function Header({ dataset }) {
+function Header({ dataset, isLarge = false }) {
   return (
     <header>
       <p>GenTube</p>
