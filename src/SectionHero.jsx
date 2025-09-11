@@ -72,8 +72,8 @@ function SectionHero({ dataset }) {
       <div class="row center">
         <div className="embla-label-triangle" style={triangleStyle()}></div>
       </div>
-      <div className="embla-label-wrap">
-        <div className="embla-label">{slides[selectedIndex]?.label}</div>
+      <div className="badge">
+        <span>{slides[selectedIndex]?.label}</span>
       </div>
 
       <div className="embla" ref={emblaRef}>
@@ -93,8 +93,9 @@ function SectionHero({ dataset }) {
           ))}
         </div>
       </div>
-
-      <ButtonCTA dataset={dataset} />
+      <div class="row center">
+        <ButtonCTA dataset={dataset} />
+      </div>
     </section>
   );
 }

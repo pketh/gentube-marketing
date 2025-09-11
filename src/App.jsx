@@ -1,6 +1,7 @@
 // import { useState } from "react";
 import Header from "./Header";
 import SectionHero from "./SectionHero";
+import SectionRemix from "./SectionRemix";
 
 const datasets = {
   default: {
@@ -49,6 +50,7 @@ const datasets = {
   // TODO art, oc, meme
   test: {
     h1: "testttt",
+    // rest of the content here...
   },
 };
 
@@ -66,6 +68,7 @@ function App() {
     <>
       <Header dataset={dataset()} />
       <SectionHero dataset={dataset()} />
+      <SectionRemix dataset={dataset()} />
     </>
   );
 }
