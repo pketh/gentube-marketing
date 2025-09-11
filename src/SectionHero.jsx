@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useState, useRef } from "react";
 import useEmblaCarousel from "embla-carousel-react";
 import Autoplay from "embla-carousel-autoplay";
 import "./embla.css";
@@ -10,6 +10,7 @@ function SectionHero({ dataset }) {
     Autoplay({ delay: 3000 }),
   ]);
   const [selectedIndex, setSelectedIndex] = useState(0);
+  const dotsRef = useRef(null);
 
   const slides = dataset.examples || [];
 
@@ -33,12 +34,33 @@ function SectionHero({ dataset }) {
     emblaApi.on("select", onSelect);
   }, [emblaApi, onSelect]);
 
+  const triangleStyle = () => {
+    const offset = 0;
+    if (!dotsRef.current || slides.length < 2) {
+      return { transform: `translateX(-${offset}px)` };
+    }
+    // calculate distance between dots
+    const dots = dotsRef.current.children;
+    const firstDot = dots[0];
+    const secondDot = dots[1];
+    if (!firstDot || !secondDot) {
+      return { transform: `translateX(-${offset}px)` };
+    }
+    const firstDotCenter = firstDot.offsetLeft + firstDot.offsetWidth / 2;
+    const secondDotCenter = secondDot.offsetLeft + secondDot.offsetWidth / 2;
+    const dotSpacing = secondDotCenter - firstDotCenter;
+
+    return {
+      transform: `translateX(${(selectedIndex - (slides.length - 1) / 2) * dotSpacing - offset}px)`,
+    };
+  };
+
   return (
     <section>
       <h1>{dataset.h1}</h1>
       <h2>{dataset.h2}</h2>
 
-      <div className="embla-dots">
+      <div className="embla-dots" ref={dotsRef}>
         {slides.map((_, index) => (
           <button
             key={index}
@@ -47,7 +69,9 @@ function SectionHero({ dataset }) {
           />
         ))}
       </div>
-
+      <div class="row center">
+        <div className="embla-label-triangle" style={triangleStyle()}></div>
+      </div>
       <div className="embla-label-wrap">
         <div className="embla-label">{slides[selectedIndex]?.label}</div>
       </div>

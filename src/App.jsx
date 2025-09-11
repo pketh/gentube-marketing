@@ -20,10 +20,28 @@ const datasets = {
       {
         label: "sample 2",
         images: [
-          "/placeholder2.webp",
-          "/placeholder2.webp",
-          "/placeholder2.webp",
-          "/placeholder2.webp",
+          "/placeholder.webp",
+          "/placeholder.webp",
+          "/placeholder.webp",
+          "/placeholder.webp",
+        ],
+      },
+      {
+        label: "sample 3",
+        images: [
+          "/placeholder.webp",
+          "/placeholder.webp",
+          "/placeholder.webp",
+          "/placeholder.webp",
+        ],
+      },
+      {
+        label: "sample 4 placeholder",
+        images: [
+          "/placeholder.webp",
+          "/placeholder.webp",
+          "/placeholder.webp",
+          "/placeholder.webp",
         ],
       },
     ],

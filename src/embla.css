@@ -33,14 +33,17 @@
 .embla-dots {
   display: flex;
   justify-content: center;
-  gap: 0.5rem;
-  margin-bottom: 1rem;
+  gap: 6px;
+  margin-bottom: 5px;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
   .embla-dot {
     width: 12px;
     height: 12px;
     border-radius: 50%;
     border: none;
-    background-color: #ccc;
+    background-color: #333;
     cursor: pointer;
     transition: background-color 0.2s;
   }
@@ -48,8 +51,24 @@
     background-color: #999;
   }
   .embla-dot-active {
-    background-color: #333;
+    background-color: #ccc;
   }
+}
+
+.row {
+  display: flex;
+  &.center {
+    justify-content: center;
+  }
+}
+
+.embla-label-triangle {
+  width: 0;
+  height: 0;
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-bottom: 8px solid var(--color-badge-background);
+  transition: transform 0.3s ease;
 }
 
 .embla-label-wrap {
