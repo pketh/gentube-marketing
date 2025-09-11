@@ -22,19 +22,24 @@ function SectionRemix({ dataset }) {
       {/* todo loop over remixesDataset */}
       {/* TODO to component */}
       <div className="remix row center">
-        <div className="remix-media remix-image">
+        {/* source */}
+        <div className="media-wrap">
           <img src="/placeholder.webp" />
           <img src="/avatar.webp" />
         </div>
+        {/* info */}
         <div className="line-arrow-wrap">
-          <img className="heart" src="/heart.svg" />
-          <div className="line-arrow"></div>
+          {remixDatasets[0].isFavorited && (
+            <img className="heart" src="/heart.svg" />
+          )}
           <div className="badge">
             <span>{remixDatasets[0].name}</span>
           </div>
+          <div className="line-arrow"></div>
         </div>
-        <div className="remix-media remix-video">
-          <img src="/placeholder.webp" />
+        {/* result */}
+        <div className="media-wrap">
+          {/* <img src="/placeholder.webp" />*/}
           <video src="/video.mp4" />
           <img src="/avatar.webp" />
         </div>

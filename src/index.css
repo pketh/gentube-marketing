@@ -33,25 +33,33 @@ button {
   }
 }
 
+.row {
+  display: flex;
+  &.center {
+    justify-content: center;
+  }
+}
+
 /* section remix */
 
-.line-arrow {
-  position: relative;
-  width: 100px;
-  height: 2px;
-  background-color: var(--color-primary);
-  margin: 1rem auto;
-
-  &::after {
-    content: "";
-    position: absolute;
-    right: 0;
-    top: 50%;
-    transform: translateY(-50%);
-    width: 0;
-    height: 0;
-    border-left: 8px solid var(--color-primary);
-    border-top: 4px solid transparent;
-    border-bottom: 4px solid transparent;
+.remix {
+  .line-arrow {
+    position: relative;
+    width: 100px;
+    height: 2px;
+    background-color: var(--color-primary);
+    margin: 1rem auto;
+    &::after {
+      content: "";
+      position: absolute;
+      right: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 0;
+      height: 0;
+      border-left: 8px solid var(--color-primary);
+      border-top: 4px solid transparent;
+      border-bottom: 4px solid transparent;
+    }
   }
 }

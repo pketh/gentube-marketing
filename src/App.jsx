@@ -67,6 +67,9 @@ function App() {
   return (
     <>
       <Header dataset={dataset()} />
+
+      {/* TODO CREATE wild images at the speed of thought */}
+
       <SectionHero dataset={dataset()} />
       <SectionRemix dataset={dataset()} />
     </>

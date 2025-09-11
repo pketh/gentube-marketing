@@ -55,13 +55,6 @@
   }
 }
 
-.row {
-  display: flex;
-  &.center {
-    justify-content: center;
-  }
-}
-
 .embla-label-triangle {
   width: 0;
   height: 0;
