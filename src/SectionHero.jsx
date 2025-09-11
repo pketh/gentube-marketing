@@ -38,23 +38,23 @@ function SectionHero({ dataset }) {
       <h1>{dataset.h1}</h1>
       <h2>{dataset.h2}</h2>
 
-      <div className="embla__dots">
+      <div className="embla-dots">
         {slides.map((_, index) => (
           <button
             key={index}
-            className={`embla__dot ${index === selectedIndex ? "embla__dot--selected" : ""}`}
+            className={`embla-dot ${index === selectedIndex ? "embla-dot-active" : ""}`}
             onClick={() => scrollTo(index)}
           />
         ))}
       </div>
 
-      <div className="embla__label">{slides[selectedIndex]?.label}</div>
+      <div className="embla-label">{slides[selectedIndex]?.label}</div>
 
       <div className="embla" ref={emblaRef}>
-        <div className="embla__container">
+        <div className="embla-container">
           {slides.map((example, index) => (
-            <div className="embla__slide" key={index}>
-              <div className="slide__images">
+            <div className="embla-slide" key={index}>
+              <div className="slide-images">
                 {example.images?.map((image, imgIndex) => (
                   <img
                     key={imgIndex}
