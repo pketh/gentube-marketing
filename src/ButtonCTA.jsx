@@ -1,5 +1,5 @@
 function ButtonCTA({ dataset }) {
-  return <button class="button-cta">{dataset.cta}</button>;
+  return <button className="button-cta">{dataset.cta}</button>;
 }
 
 export default ButtonCTA;

@@ -20,10 +20,10 @@ const datasets = {
       {
         label: "sample 2",
         images: [
-          "/placeholder.webp",
-          "/placeholder.webp",
-          "/placeholder.webp",
-          "/placeholder.webp",
+          "/placeholder2.webp",
+          "/placeholder2.webp",
+          "/placeholder2.webp",
+          "/placeholder2.webp",
         ],
       },
     ],
