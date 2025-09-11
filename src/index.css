@@ -1,0 +1,13 @@
+:root {
+  --color-primary: white;
+  --color-primary-background: black;
+}
+
+body {
+  color: var(--color-primary);
+  background-color: var(--color-primary-background);
+}
+
+header {
+  display: flex;
+}
