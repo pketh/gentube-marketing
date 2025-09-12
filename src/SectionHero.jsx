@@ -55,7 +55,7 @@ function SectionHero({ dataset }) {
   };
 
   return (
-    <section>
+    <section className="hero">
       <h1>{dataset.h1}</h1>
       <h2>{dataset.h2}</h2>
 

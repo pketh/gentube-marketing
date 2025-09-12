@@ -10,7 +10,7 @@ const datasets = {
     cta: "Start Creating",
     examples: [
       {
-        label: "Create Original Characters",
+        label: "Original Characters",
         images: [
           "/placeholder.webp",
           "/placeholder.webp",
