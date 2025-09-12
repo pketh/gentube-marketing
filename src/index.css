@@ -40,6 +40,74 @@ button {
   }
 }
 
+/* embla carousel */
+
+.carousel {
+  overflow: hidden;
+  max-width: 600px;
+  margin: 0 auto;
+  .carousel-container {
+    display: flex;
+  }
+  .slide {
+    flex: 0 0 100%;
+    min-width: 0;
+    padding: 2rem;
+    margin-right: 1rem;
+    border-radius: 8px;
+    text-align: center;
+  }
+  .slide-images {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+  }
+  .slide-images img {
+    max-width: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+    @media (max-width: 600px) {
+      max-width: 80px;
+    }
+  }
+}
+
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-bottom: 5px;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+  .carousel-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: none;
+    background-color: #333;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+  .carousel-dot:hover {
+    background-color: #999;
+  }
+  .carousel-dot-active {
+    background-color: #ccc;
+  }
+}
+
+.carousel-label-triangle {
+  width: 0;
+  height: 0;
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-bottom: 8px solid var(--color-badge-background);
+  transition: transform 0.3s ease;
+}
+
 /* section remix */
 
 .remix {

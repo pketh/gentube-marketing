@@ -60,26 +60,26 @@ function SectionHero({ dataset }) {
       <h1>{dataset.h1}</h1>
       <h2>{dataset.h2}</h2>
 
-      <div className="embla-dots" ref={dotsRef}>
+      <div className="carousel-dots" ref={dotsRef}>
         {slides.map((_, index) => (
           <button
             key={index}
-            className={`embla-dot ${index === selectedIndex ? "embla-dot-active" : ""}`}
+            className={`carousel-dot ${index === selectedIndex ? "carousel-dot-active" : ""}`}
             onClick={() => scrollTo(index)}
           />
         ))}
       </div>
       <div className="row center">
-        <div className="embla-label-triangle" style={triangleStyle()}></div>
+        <div className="carousel-label-triangle" style={triangleStyle()}></div>
       </div>
       <div className="badge">
         <span>{slides[selectedIndex]?.label}</span>
       </div>
 
-      <div className="embla" ref={emblaRef}>
-        <div className="embla-container">
+      <div className="carousel" ref={emblaRef}>
+        <div className="carousel-container">
           {slides.map((example, index) => (
-            <div className="embla-slide" key={index}>
+            <div className="slide" key={index}>
               <div className="slide-images">
                 {example.images?.map((image, imgIndex) => (
                   <img
