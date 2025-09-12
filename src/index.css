@@ -40,11 +40,21 @@ button {
   }
 }
 
+.user-image {
+  max-width: 160px;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+  background-color: pink;
+  @media (max-width: 600px) {
+    max-width: 80px;
+  }
+}
 /* embla carousel */
 
 .carousel {
   overflow: hidden;
-  max-width: 600px;
+  max-width: 700px;
   margin: 0 auto;
   .carousel-container {
     display: flex;
@@ -60,17 +70,9 @@ button {
   .slide-images {
     display: flex;
     flex-wrap: wrap;
-    gap: 1rem;
+    gap: 20px;
     justify-content: center;
     align-items: center;
-  }
-  .slide-images img {
-    max-width: 120px;
-    object-fit: cover;
-    border-radius: 8px;
-    @media (max-width: 600px) {
-      max-width: 80px;
-    }
   }
 }
 
@@ -110,13 +112,27 @@ button {
 
 /* section remix */
 
-.remix {
+.remix-wrap {
+  .remix {
+    display: flex;
+    width: 100%;
+    max-width: 600px;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+  }
+  .user-image {
+    max-width: 200px;
+  }
+  .line-arrow-wrap {
+    width: 30%;
+  }
   .line-arrow {
     position: relative;
-    width: 100px;
-    height: 2px;
+    height: 1px;
     background-color: var(--color-primary);
     margin: 1rem auto;
+    margin-top: 0;
     &::after {
       content: "";
       position: absolute;
@@ -125,9 +141,35 @@ button {
       transform: translateY(-50%);
       width: 0;
       height: 0;
-      border-left: 8px solid var(--color-primary);
-      border-top: 4px solid transparent;
-      border-bottom: 4px solid transparent;
+      border-left: 12px solid var(--color-primary);
+      border-top: 6px solid transparent;
+      border-bottom: 6px solid transparent;
+    }
+  }
+  .media-wrap {
+    position: relative;
+    .user-avatar {
+      position: absolute;
+      left: 8px;
+      bottom: 10px;
+      width: 40px;
+      height: 40px;
+      border-radius: 100px;
+    }
+  }
+  .line-annotation {
+    position: relative;
+    .badge {
+      justify-content: flex-start;
+      margin-bottom: 10px;
+      span {
+        margin: 0;
+      }
+    }
+    .heart {
+      position: absolute;
+      top: -12px;
+      left: -5px;
     }
   }
 }

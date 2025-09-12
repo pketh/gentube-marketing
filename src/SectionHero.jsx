@@ -1,7 +1,6 @@
 import { useCallback, useEffect, useState, useRef } from "react";
 import useEmblaCarousel from "embla-carousel-react";
 import Autoplay from "embla-carousel-autoplay";
-import "./embla.css";
 
 import ButtonCTA from "./ButtonCTA";
 
@@ -86,6 +85,7 @@ function SectionHero({ dataset }) {
                     key={imgIndex}
                     src={image}
                     alt={`${example.label} ${imgIndex + 1}`}
+                    className="user-image"
                   />
                 ))}
               </div>
